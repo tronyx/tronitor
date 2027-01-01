@@ -1,5 +1,5 @@
 pytest>=7
 coverage>=7
-ruff==0.17.6
-mypy==2.4.1
+ruff==0.17.8
+mypy==2.5.0
 tomli>=2
